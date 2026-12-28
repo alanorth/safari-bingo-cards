@@ -44,3 +44,4 @@ id,date_added,common_name,other_names,region,country,reserve,reference,image,vip
 47,2026-03-16,Topi,,"Eastern Africa,Southern Africa",Kenya,Mara,https://en.wikipedia.org/wiki/Topi,https://upload.wikimedia.org/wikipedia/commons/f/f0/Topi_(Damaliscus_lunatus_jimela)_female.jpg,centre,
 48,2026-04-30,East African oryx,Beisa Oryx,Eastern Africa,Kenya,Samburu,https://en.wikipedia.org/wiki/East_African_oryx,https://upload.wikimedia.org/wikipedia/commons/d/dd/Common_beisa_oryx_%28Oryx_beisa_beisa%29_female.jpg,centre,
 49,2026-04-30,Gerenuk,,Eastern Africa,Kenya,Samburu,https://en.wikipedia.org/wiki/Gerenuk,https://upload.wikimedia.org/wikipedia/commons/c/ce/Litocranius_walleri_walleri_49916163.jpg,low,
+50,2026-12-28,Rothschild’s giraffe,,Eastern Africa,Kenya,Ol Pejeta,https://en.wikipedia.org/wiki/Rothschild's_giraffe,https://upload.wikimedia.org/wikipedia/commons/6/68/Giraffe_%2816301090250%29.jpg,attention,
